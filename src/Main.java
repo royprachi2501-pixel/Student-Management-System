@@ -1,5 +1,6 @@
 public class Main {
-    public static void main(Strings[] args){
+    public static void main(String[] args){
+        System.out.println("Student Management System");
 
     }
 }
